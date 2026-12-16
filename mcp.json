@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "fellowera-latex": {
+      "url": "https://api.fellowera.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${FELLOWERA_MCP_TOKEN}"
+      }
+    }
+  }
+}

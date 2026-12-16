@@ -1,0 +1,6 @@
+.env
+.env.*
+.cursor/
+.grok/
+*.log
+.DS_Store

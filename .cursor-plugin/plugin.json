@@ -1,0 +1,28 @@
+{
+  "name": "fellowera-latex",
+  "displayName": "FellowEra LaTeX",
+  "version": "1.0.0",
+  "description": "Check claims against saved LaTeX and BibTeX files, cite source lines, and propose edits for author review in FellowEra.",
+  "author": {
+    "name": "FellowEra",
+    "email": "support@fellowera.com"
+  },
+  "homepage": "https://fellowera.com/latex-mcp/",
+  "repository": "https://github.com/Huanz86251/fellowera_Grok",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["latex", "bibtex", "research", "peer-review", "mcp"],
+  "mcpServers": "./mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "FELLOWERA_MCP_TOKEN": {
+        "type": "string",
+        "title": "FellowEra access token",
+        "description": "Paste the token without the Bearer prefix. For shared installations, use a dedicated account with access only to team-approved projects.",
+        "minLength": 1
+      }
+    },
+    "required": ["FELLOWERA_MCP_TOKEN"]
+  }
+}
